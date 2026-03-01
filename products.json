@@ -1,0 +1,17 @@
+[
+  { "store": "Jewel", "name": "Roma Tomatoes", "price": 4.00 },
+  { "store": "Target", "name": "Vine Tomatoes", "price": 5.00 },
+  { "store": "Whole Foods", "name": "Organic Tomatoes", "price": 6.25 },
+  { "store": "Aldi", "name": "Roma Tomatoes", "price": 3.75 },
+
+  { "store": "Aldi", "name": "Whole Milk", "price": 2.89 },
+  { "store": "Target", "name": "Whole Milk", "price": 3.19 },
+  { "store": "Jewel", "name": "Whole Milk", "price": 3.09 },
+
+  { "store": "Jewel", "name": "White Bread", "price": 2.49 },
+  { "store": "Aldi", "name": "White Bread", "price": 2.19 },
+  { "store": "Target", "name": "White Bread", "price": 2.79 },
+
+  { "store": "Whole Foods", "name": "Bananas (1 lb)", "price": 1.29 },
+  { "store": "Jewel", "name": "Bananas (1 lb)", "price": 1.09 }
+]
